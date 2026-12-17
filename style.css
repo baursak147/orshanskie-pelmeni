@@ -74,8 +74,6 @@ body {
 
 /* ГЛАВНЫЙ ЭКРАН */
 
-/* Герой — колонка: текст → корова (занимает всё свободное место) → кнопка.
-   Ничего не накладывается друг на друга, поэтому работает на любой ширине. */
 .hero {
     position: relative;
     min-height: calc(100vh - var(--header-h));
@@ -117,17 +115,14 @@ body {
     color: #302522;
 }
 
-/* КОРОВА */
-
 .hero-images {
     position: relative;
     flex: 1 1 auto;
     width: 100%;
-    max-width: 1100px;
-    min-height: 240px;
+    max-width: 1400px;
+    min-height: 380px;
 }
 
-/* Корова вписывается целиком (contain) в доступное место и никогда не обрезается */
 .cow {
     position: absolute;
     inset: 0;
@@ -137,7 +132,6 @@ body {
     object-position: center bottom;
 }
 
-/* КНОПКА */
 
 .main-button {
     position: relative;

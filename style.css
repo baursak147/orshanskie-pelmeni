@@ -74,8 +74,6 @@ body {
 
 /* ГЛАВНЫЙ ЭКРАН */
 
-/* Герой — колонка: текст → корова (занимает всё свободное место) → кнопка.
-   Ничего не накладывается друг на друга, поэтому работает на любой ширине. */
 .hero {
     position: relative;
     min-height: calc(100vh - var(--header-h));
@@ -127,7 +125,6 @@ body {
     min-height: 240px;
 }
 
-/* Корова вписывается целиком (contain) в доступное место и никогда не обрезается */
 .cow {
     position: absolute;
     inset: 0;
@@ -170,7 +167,6 @@ body {
     bottom: 0;
 }
 
-/* ОСТАЛЬНЫЕ РАЗДЕЛЫ */
 
 .about,
 .catalog,
@@ -196,7 +192,6 @@ body {
     font-size: 16px;
 }
 
-/* ПОДВАЛ */
 
 footer {
     padding: 30px;
@@ -205,7 +200,6 @@ footer {
     color: #e2ff95;
 }
 
-/* СЕКЦИЯ О НАС И МАГАЗИНЫ */
 
 .about,
 .shops {
@@ -229,7 +223,6 @@ footer {
     margin-bottom: 35px;
 }
 
-/* ПРЕИМУЩЕСТВА */
 
 .advantages {
     display: grid;
@@ -268,7 +261,6 @@ footer {
     margin: 0 auto;
 }
 
-/* Десктоп: «Йошкар-Ола» слева на две строки, два остальных города справа друг под другом */
 .shop-card:first-child {
     grid-row: span 2;
 }
@@ -317,8 +309,6 @@ footer {
     padding-bottom: 0;
 }
 
-/* Корова идёт по нижней кромке секции, в потоке — данные магазинов не закрывает.
-   У картинки снизу ~7% прозрачного поля, поэтому слегка «утапливаем» её. */
 .walking-cow {
     max-width: 1100px;
     margin: 28px auto calc(var(--cow-w) * -0.05);
@@ -332,8 +322,6 @@ footer {
     width: var(--cow-w);
     height: auto;
 }
-
-/* КАТАЛОГ ТОВАРОВ */
 
 .catalog {
     padding: 90px 7%;
@@ -364,8 +352,6 @@ footer {
     font-size: 16px;
 }
 
-/* КНОПКИ КАТЕГОРИЙ */
-
 .catalog-filters {
     display: flex;
     justify-content: center;
@@ -394,7 +380,6 @@ footer {
     border-color: #648F24;
 }
 
-/* СЕТКА ТОВАРОВ */
 
 .catalog-grid {
     display: grid;
@@ -404,7 +389,6 @@ footer {
     margin: 0 auto;
 }
 
-/* КАРТОЧКА */
 
 .product-card {
     position: relative;
@@ -456,13 +440,11 @@ footer {
     margin-top: 12px;
 }
 
-/* СКРЫТИЕ ТОВАРОВ ПРИ ФИЛЬТРАЦИИ */
 
 .product-card.hidden {
     display: none;
 }
 
-/* ФОТОГРАФИИ В КАРТОЧКАХ КАТАЛОГА */
 
 .product-image {
     width: 100%;
@@ -554,8 +536,6 @@ footer {
     .header {
         padding: 0 4%;
     }
-
-    /* Герой по высоте подстраивается под содержимое, корова держит пропорции картинки */
     .hero {
         min-height: 0;
         padding: 28px 20px 36px;
@@ -669,9 +649,6 @@ footer {
         justify-content: center;
     }
 }
-/* ============================================================
-   КНОПКА-ГАМБУРГЕР И МОБИЛЬНОЕ МЕНЮ (до 900px)
-   ============================================================ */
 
 .menu-toggle {
     display: none;
@@ -704,7 +681,7 @@ footer {
     outline-offset: 3px;
 }
 
-/* Три полоски: каждая лежит в центре кнопки и сдвигается от него */
+/* Три полоски */
 .menu-toggle span {
     position: absolute;
     top: 50%;
@@ -720,7 +697,7 @@ footer {
 .menu-toggle span:nth-child(1) { transform: translateY(-7px); }
 .menu-toggle span:nth-child(3) { transform: translateY(7px); }
 
-/* Открыто: гамбургер превращается в крестик */
+/* Крестик */
 .menu-toggle[aria-expanded="true"] {
     background: #8FC400;
 }
@@ -734,8 +711,6 @@ footer {
     .menu-toggle {
         display: block;
     }
-
-    /* Выпадающая карточка в стиле остального сайта (рамка + салатовая тень) */
     .navigation {
         position: absolute;
         top: calc(100% + 12px);
@@ -808,17 +783,12 @@ footer {
     }
 }
 
-/* Корова в магазинах стоит на нижней кромке секции — нижний отступ не нужен */
 .shops {
     padding-bottom: 0;
 }
 
-/* ============================================================
-   ДЕСКТОП (от 901px): коровы как в исходном дизайне
-   ============================================================ */
 @media (min-width: 901px) {
 
-    /* Главная корова — крупная, на весь экран героя */
     .hero {
         height: calc(100vh - var(--header-h));
         min-height: 650px;
@@ -861,8 +831,6 @@ footer {
     .main-button:hover {
         transform: translate(-50%, -3px);
     }
-
-    /* Идущая корова — 350px справа внизу, как было */
     .shops {
         padding-bottom: 80px;
     }
@@ -881,8 +849,6 @@ footer {
     .walking-cow img {
         width: 100%;
     }
-
-    /* Сетка магазинов как была: свободная ячейка справа внизу — место для коровы */
     .shop-card:first-child {
         grid-row: auto;
     }

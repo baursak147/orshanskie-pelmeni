@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оршанские пельмени</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Оршанские пельмени">
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="site-nav" aria-label="Основное меню">
+                <a href="#about">О компании</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#shops">Магазины</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+
+
+        </div>
+    </header>
+
+    <main>
+
+
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>ВКУС, КОТОРЫЙ ОБЪЕДИНЯЕТ!</h1>
+
+        <p>
+            Любимые продукты для вкусных домашних обедов.
+        </p>
+    </div>
+
+    <div class="hero-images">
+        <img
+            src="images/cow.png"
+            alt="Корова — персонаж бренда"
+            class="cow"
+            width="1883"
+            height="1338"
+            fetchpriority="high"
+        >
+    </div>
+
+    <a href="#catalog" class="main-button">
+        Смотреть каталог
+    </a>
+
+</section>
+
+<section class="about" id="about">
+    <h2>О НАС</h2>
+
+    <p class="about-intro">
+        Оршанские пельмени — продукция для тех,
+        кто ценит вкус и удобство домашних блюд.
+    </p>
+
+    <div class="advantages">
+        <div class="advantage">Собственное производство полуфабрикатов</div>
+        <div class="advantage">Ручная лепка</div>
+        <div class="advantage">100% натуральные ингредиенты</div>
+        <div class="advantage">Без искусственных добавок и заменителей</div>
+        <div class="advantage">Отличное качество по доступной цене</div>
+        <div class="advantage">Вкус из детства</div>
+    </div>
+</section>
+
+
+
+<section class="catalog" id="catalog">
+    <div class="catalog-container">
+
+        <div class="catalog-header">
+            <p class="section-label">НАШ АССОРТИМЕНТ</p>
+            <h2>Каталог продукции</h2>
+            <p class="catalog-description">
+                Выбирайте любимые блюда для вкусного обеда или ужина.
+            </p>
+        </div>
+
+        <div class="catalog-filters">
+            <button class="filter-button active" data-category="all">Все продукты</button>
+            <button class="filter-button" data-category="vareniki">Вареники</button>
+            <button class="filter-button" data-category="dough">Блюда из теста</button>
+            <button class="filter-button" data-category="meat">Мясные изделия</button>
+            <button class="filter-button" data-category="syrniki">Сырники</button>
+        </div>
+
+        <div class="catalog-grid">
+
+            <!-- ВАРЕНИКИ -->
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-griby-450.jpg" alt="Вареники с картофелем, грибами и луком">
+                </div>
+                <div class="product-number">01</div>
+                <h3>Вареники с картофелем, грибами и луком</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">210 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-kartofel-tvorog-450.jpg" alt="Вареники с картофелем и творогом">
+                </div>
+                <div class="product-number">02</div>
+                <h3>Вареники с картофелем и творогом</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">191 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-griby-900.jpg" alt="Вареники с картофелем, грибами и луком">
+                </div>
+                <div class="product-number">03</div>
+                <h3>Вареники с картофелем, грибами и луком</h3>
+                <p class="product-weight">900 г</p>
+                <p class="product-price">417 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-kartofel-900.jpg" alt="Вареники с картофелем">
+                </div>
+                <div class="product-number">04</div>
+                <h3>Вареники с картофелем</h3>
+                <p class="product-weight">900 г</p>
+                <p class="product-price">383 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-kartofel-450.jpg" alt="Вареники с картофелем">
+                </div>
+                <div class="product-number">05</div>
+                <h3>Вареники с картофелем</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">191 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-tvorog-450.jpg" alt="Вареники с творогом">
+                </div>
+                <div class="product-number">06</div>
+                <h3>Вареники с творогом</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">209 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-tvorog-900.jpg" alt="Вареники с творогом">
+                </div>
+                <div class="product-number">07</div>
+                <h3>Вареники с творогом</h3>
+                <p class="product-weight">900 г</p>
+                <p class="product-price">465 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="vareniki">
+                <div class="product-image">
+                    <img src="images/products/vareniki-vishnya-900.jpg" alt="Вареники с творогом и вишней">
+                </div>
+                <div class="product-number">08</div>
+                <h3>Вареники с творогом и вишней</h3>
+                <p class="product-weight">900 г</p>
+                <p class="product-price">451 ₽</p>
+            </div>
+
+            <!-- БЛЮДА ИЗ ТЕСТА -->
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/khinkali-450.jpg" alt="Хинкали">
+                </div>
+                <div class="product-number">09</div>
+                <h3>Хинкали</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">299 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/khinkali-900.jpg" alt="Хинкали">
+                </div>
+                <div class="product-number">10</div>
+                <h3>Хинкали</h3>
+                <p class="product-weight">900 г</p>
+                <p class="product-price">598 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/manty-450.jpg" alt="Манты по-сибирски">
+                </div>
+                <div class="product-number">11</div>
+                <h3>Манты по-сибирски</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">259 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/manty-900.jpg" alt="Манты по-сибирски">
+                </div>
+                <div class="product-number">12</div>
+                <h3>Манты по-сибирски</h3>
+                <p class="product-weight">900 г</p>
+                <p class="product-price">520 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/ravioli-cheese-450.jpg" alt="Равиоли с сыром">
+                </div>
+                <div class="product-number">13</div>
+                <h3>Равиоли с сыром</h3>
+                <p class="product-weight">450 г</p>
+                <p class="product-price">316 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/chebureki-chicken-500.jpg" alt="Чебуреки с курицей">
+                </div>
+                <div class="product-number">14</div>
+                <h3>Чебуреки с курицей</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">240 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/chebureki-home-500.jpg" alt="Чебуреки по-домашнему">
+                </div>
+                <div class="product-number">15</div>
+                <h3>Чебуреки по-домашнему</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">282 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="dough">
+                <div class="product-image">
+                    <img src="images/products/cheburek-cheese-500.jpg" alt="Чебурек с сыром">
+                </div>
+                <div class="product-number">16</div>
+                <h3>Чебурек с сыром</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">309 ₽</p>
+            </div>
+
+            <!-- МЯСНЫЕ ИЗДЕЛИЯ -->
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/kotlety-pozharskie-500.jpg" alt="Котлеты Пожарские">
+                </div>
+                <div class="product-number">17</div>
+                <h3>Котлеты «Пожарские»</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">325 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/bitochki-home-500.jpg" alt="Биточки домашние">
+                </div>
+                <div class="product-number">18</div>
+                <h3>Биточки домашние</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">370 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/cordon-bleu-500.jpg" alt="Кордон блю">
+                </div>
+                <div class="product-number">19</div>
+                <h3>Кордон блю</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">377 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/kotlety-kiev-500.jpg" alt="Котлеты по-киевски">
+                </div>
+                <div class="product-number">20</div>
+                <h3>Котлеты по-киевски</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">358 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/shnitsel-home-500.jpg" alt="Шницель домашний">
+                </div>
+                <div class="product-number">21</div>
+                <h3>Шницель домашний</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">398 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/kotlety-home-500.jpg" alt="Котлеты домашние">
+                </div>
+                <div class="product-number">22</div>
+                <h3>Котлеты домашние</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">361 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/kotlety-turkey-500.jpg" alt="Котлеты из индейки">
+                </div>
+                <div class="product-number">23</div>
+                <h3>Котлеты из индейки</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">361 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/tefteli-500.jpg" alt="Тефтели">
+                </div>
+                <div class="product-number">24</div>
+                <h3>Тефтели</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">359 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/frikadelki-500.jpg" alt="Фрикадельки Любимые">
+                </div>
+                <div class="product-number">25</div>
+                <h3>Фрикадельки «Любимые»</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">326 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/nuggets-500.jpg" alt="Наггетсы">
+                </div>
+                <div class="product-number">26</div>
+                <h3>Наггетсы</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">356 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/chicken-sticks-500.jpg" alt="Куриные палочки">
+                </div>
+                <div class="product-number">27</div>
+                <h3>Куриные палочки</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">291 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/chicken-wings-500.jpg" alt="Чикен крылья">
+                </div>
+                <div class="product-number">28</div>
+                <h3>Чикен крылья</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">319 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/golubtsy-lazy-500.jpg" alt="Голубцы ленивые">
+                </div>
+                <div class="product-number">29</div>
+                <h3>Голубцы ленивые</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">261 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="meat">
+                <div class="product-image">
+                    <img src="images/products/zrazy-500.jpg" alt="Зразы любительские">
+                </div>
+                <div class="product-number">30</div>
+                <h3>Зразы любительские</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">369 ₽</p>
+            </div>
+
+            <!-- СЫРНИКИ -->
+
+            <div class="product-card" data-category="syrniki">
+                <div class="product-image">
+                    <img src="images/products/syrniki-500.jpg" alt="Сырники">
+                </div>
+                <div class="product-number">31</div>
+                <h3>Сырники</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">360 ₽</p>
+            </div>
+
+            <div class="product-card" data-category="syrniki">
+                <div class="product-image">
+                    <img src="images/products/syrniki-filled-500.jpg" alt="Сырники с начинкой">
+                </div>
+                <div class="product-number">32</div>
+                <h3>Сырники с начинкой</h3>
+                <p class="product-weight">500 г</p>
+                <p class="product-price">371 ₽</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<section class="shops" id="shops">
+    <h2>НАШИ МАГАЗИНЫ</h2>
+    <p class="shops-intro">Найдите ближайший фирменный магазин</p>
+
+    <div class="shops-grid">
+
+        <div class="shop-card">
+            <h3>Йошкар-Ола</h3>
+            <p>ул. Анникова, 9б <span>8:00–19:00</span></p>
+            <p>ул. Анциферова, 21а <span>9:00–20:00</span></p>
+            <p>ул. Баумана, 11б <span>9:00–20:00</span></p>
+            <p>Бульвар Чавайна, 16 <span>8:00–19:00</span></p>
+            <p>ул. Рябинина, 17 <span>8:00–19:00</span></p>
+            <p>ул. Йывана Кырли, 42а <span>9:00–20:00</span></p>
+            <p>п. Руэм, ул. Кооперативная, 10 <span>9:00–20:00</span></p>
+        </div>
+
+        <div class="shop-card">
+            <h3>Оршанский район</h3>
+            <p>дер. Большая Орша, ул. Школьная, 125а <span>9:00–20:00</span></p>
+            <p>пгт. Оршанка, ул. Юбилейная, 1/12 <span>8:00–20:00</span></p>
+            <p>пгт. Оршанка, ул. Пограничная, 19 <span>8:00–21:00</span></p>
+        </div>
+
+        <div class="shop-card">
+            <h3>Яранск</h3>
+            <p>Яранск, ул. Некрасова, 39 <span>8:00–19:00</span></p>
+            <p>дер. Пушкино, ул. Пушкина, 8 <span>8:00–18:00</span></p>
+        </div>
+
+    </div>
+    <div class="walking-cow">
+    <img src="images/walking_cow.png" alt="Идущая корова" width="671" height="722" loading="lazy">
+</div>
+</section>
+
+<section class="contacts" id="contacts">
+    <div class="contacts-container">
+
+
+        <h2>Есть вопросы?</h2>
+
+        <p class="contacts-text">
+            Заходите в нашу группу ВКонтакте!
+            Следите за новостями компании и
+            узнавайте больше о нашей продукции.
+        </p>
+
+            <a href="https://vk.ru/orsha.pelmeni" target="_blank"
+               class="contacts-button">
+                Мы ВКонтакте ↗
+            </a>
+        </div>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>© Оршанские пельмени</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ТВОЙ-ДОМЕН/sitemap.xml
+Sitemap: https://baursak147.github.io/orshanskie-pelmeni/sitemap.xml
